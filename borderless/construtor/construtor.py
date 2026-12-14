@@ -5,3 +5,4 @@ class Gato:
 
 nome_gato = input('Digite o nome de seu gato: ')
 g1 = Gato(nome_gato)
+
