@@ -6,7 +6,7 @@ class Carro:
 
     def acelerar(self, valor):
         self.velocidade += valor
-
+ 
     def frear(self, valor):
         self.velocidade -= valor
 
