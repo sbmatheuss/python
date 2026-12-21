@@ -1,5 +1,4 @@
 # OBJETO ABSTRATO
-
 class Notificacao:
     def __init__(self, horario=14, tipo='audio', estado='fechado'):
         # Atributos 
