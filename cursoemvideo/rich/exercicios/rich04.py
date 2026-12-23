@@ -9,3 +9,5 @@ tabela.add_row("Lápis", "R$1,50")
 tabela.add_row("Borracha", "[green]R$5,00[/]")
 
 print(tabela)
+
+
