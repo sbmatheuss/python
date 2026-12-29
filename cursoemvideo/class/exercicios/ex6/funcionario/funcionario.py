@@ -1,0 +1,12 @@
+from rich import print
+from pessoa.pessoa import Pessoa
+
+# subclasse
+class Funcionario(Pessoa):
+    def __init__(self, nome, idade, cargo, setor):
+        super().__init__(nome, idade)
+        self.cargo = cargo
+        self.setor = setor
+
+    def bater_ponto(self):
+        print(f"{self.nome} acabou de bater ponto.")
